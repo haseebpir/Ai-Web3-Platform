@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🛡️ Safix — AI & Web3 Security Platform
+# Safix: AI & Web3 Security Platform
 
 ### Protecting digital assets and identities with AI-driven security, built for Web3.
 
@@ -16,28 +16,28 @@
 
 ---
 
-## ✨ Overview
+## Overview
 
-**Safix** is an AI and Web3 security platform that helps individuals and businesses protect digital assets, wallets, and identities. It combines AI-powered fraud detection with on-chain transaction monitoring — making Web3 safer and easier to trust.
-
----
-
-## 💼 Why Users (and Clients) Love This
-
-- 🧠 **AI Fraud & Risk Detection** — Flags suspicious transactions and scam patterns in real time
-- 🪪 **Decentralized Identity Verification** — Secure, privacy-first identity checks on-chain
-- 🔍 **Smart Contract Risk Scanning** — Highlights vulnerabilities before funds are ever at risk
-- 👛 **Wallet Monitoring** — Real-time alerts for unusual wallet or transaction activity
-- 🔔 **Instant Security Alerts** — Immediate notifications the moment risk is detected
-- 📊 **Transaction Transparency Dashboard** — Clear visibility into blockchain activity and history
-- 🌐 **Multi-Chain Support** — Monitoring and protection across multiple blockchain networks
-- 🏢 **Enterprise-Ready Tools** — Built for businesses managing multiple wallets or contracts
-- 🚀 **Simple, Guided Onboarding** — Makes Web3 security approachable, even for non-technical users
-- 🔒 **Privacy-First Architecture** — Security without compromising user data ownership
+**Safix** is an AI and Web3 security platform that helps individuals and businesses protect digital assets, wallets, and identities. It combines AI-powered fraud detection with on-chain transaction monitoring: making Web3 safer and easier to trust.
 
 ---
 
-## 🧱 How It Works
+## Why Users (and Clients) Love This
+
+- **AI Fraud & Risk Detection**: Flags suspicious transactions and scam patterns in real time
+- **Decentralized Identity Verification**: Secure, privacy-first identity checks on-chain
+- **Smart Contract Risk Scanning**: Highlights vulnerabilities before funds are ever at risk
+- **Wallet Monitoring**: Real-time alerts for unusual wallet or transaction activity
+- **Instant Security Alerts**: Immediate notifications the moment risk is detected
+- **Transaction Transparency Dashboard**: Clear visibility into blockchain activity and history
+- **Multi-Chain Support**: Monitoring and protection across multiple blockchain networks
+- **Enterprise-Ready Tools**: Built for businesses managing multiple wallets or contracts
+- **Simple, Guided Onboarding**: Makes Web3 security approachable, even for non-technical users
+- **Privacy-First Architecture**: Security without compromising user data ownership
+
+---
+
+## How It Works
 
 | Feature | Experience |
 |---|---|
@@ -49,9 +49,9 @@
 
 ---
 
-## 🛠️ Tech Stack (Under the Hood)
+## Tech Stack (Under the Hood)
 
-**Web Platform:** Next.js — real-time security dashboard
+**Web Platform:** Next.js: real-time security dashboard
 **Mobile App:** React Native for alerts and monitoring on the go
 **Backend:** Node.js powering risk analysis and transaction monitoring
 **AI Layer:** Machine learning models trained for fraud detection & risk scoring
@@ -61,7 +61,7 @@ This stack allows Safix to detect and respond to threats **instantly**, without 
 
 ---
 
-## 🎯 Who This Is For
+## Who This Is For
 
 - Web3 platforms & crypto exchanges needing built-in security tools
 - DeFi projects requiring smart contract risk monitoring
@@ -70,26 +70,26 @@ This stack allows Safix to detect and respond to threats **instantly**, without 
 
 ---
 
-## 🤝 Let's Build Yours
+## Let's Build Yours
 
 This project showcases a production-ready AI + Web3 security platform. If you're looking to build your own security, identity, or risk-monitoring product, I can design and build it end-to-end.
 
 ---
 
-## 👨‍💻 About the Developer
+## ‍ About the Developer
 
-**Haseeb P.** — Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
+**Haseeb P.**: Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
 
-I help founders and businesses turn complex ideas into seamless, scalable digital products — without wasting time or money on poor execution.
+I help founders and businesses turn complex ideas into smooth, scalable digital products: without wasting time or money on poor execution.
 
 **Why Work With Me?**
 
-- 🏆 **10+ Years of Experience** leading UI/UX design & product development
-- 📱 **2M+ Users** interacting with mobile/web apps I've designed & built
-- 🔁 **End-to-End Delivery** — from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
-- ⚙️ **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
-- 🧰 **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
+- **10+ Years of Experience** leading UI/UX design & product development
+- **2M+ Users** interacting with mobile/web apps I've designed & built
+- **End-to-End Delivery**: from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
+- **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
+- **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
 
-📧 **Email:** ha33267@gmail.com
+ **Email:** ha33267@gmail.com
 
-> 💬 Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
+> Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
